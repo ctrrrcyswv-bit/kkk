@@ -1,4 +1,3 @@
-local Loader = {}
 local CurrentGame = nil
 
 local function DetectGame()
